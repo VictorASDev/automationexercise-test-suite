@@ -66,16 +66,33 @@ Se o repositório ainda não tiver `package.json` e Cypress configurado, a equip
 Abra o Cypress em modo interativo:
 
 ```bash
-npx cypress open
+npm run test:open
 ```
 
-Execute os testes em modo headless:
+Execute todos os testes em modo headless:
 
 ```bash
-npx cypress run
+npm test
 ```
 
-Os comandos acima usam o binário local instalado pelas dependências do projeto. Se a equipe definir scripts próprios no `package.json`, registre-os aqui e mantenha os comandos atualizados.
+Os comandos também podem ser executados diretamente com `npx cypress open` e `npx cypress run`.
+
+## Casos automatizados implementados
+
+| Caso | Funcionalidade | Arquivo |
+| --- | --- | --- |
+| CT08 | Produtos e detalhes | `cypress/e2e/01-produtos-e-detalhes.cy.js` |
+| CT09 | Pesquisa de produtos | `cypress/e2e/02-pesquisar-produto.cy.js` |
+| CT12 | Adicionar produtos ao carrinho | `cypress/e2e/03-adicionar-produtos-carrinho.cy.js` |
+| CT17 | Remover produto do carrinho | `cypress/e2e/04-remover-produto-carrinho.cy.js` |
+| CT25 | Rolagem e botão de retorno ao topo | `cypress/e2e/05-rolagem-com-botao.cy.js` |
+| CT01 | Cadastro de novo usuário | `cypress/e2e/06-cadastro-novo-usuario.cy.js` |
+| CT02 | Login com credenciais inválidas | `cypress/e2e/07-login-invalido.cy.js` |
+| CT06 | Envio do formulário de contato | `cypress/e2e/08-contato.cy.js` |
+| CT10 | Assinatura na página inicial | `cypress/e2e/09-assinatura-home.cy.js` |
+| CT11 | Assinatura na página do carrinho | `cypress/e2e/10-assinatura-carrinho.cy.js` |
+
+Última execução registrada em 08/12/2026: **10 specs executados, 10 testes aprovados e 0 testes reprovados**.
 
 ## Organização sugerida
 
@@ -115,9 +132,9 @@ O relatório técnico deve incluir identificação da equipe e da aplicação, c
 
 ## Situação do trabalho
 
-- [ ] Confirmar funcionalidades e fluxos disponíveis na aplicação.
+- [x] Confirmar funcionalidades e fluxos disponíveis na aplicação.
 - [ ] Planejar e documentar pelo menos 15 casos positivos e negativos.
-- [ ] Automatizar pelo menos 10 casos com Cypress e JavaScript.
+- [x] Automatizar pelo menos 10 casos com Cypress e JavaScript.
 - [ ] Executar manualmente e documentar os casos não automatizados.
 - [ ] Registrar resultados, evidências e análise de falhas.
 - [ ] Concluir o relatório técnico e preparar a demonstração ao vivo.
