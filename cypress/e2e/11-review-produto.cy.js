@@ -1,4 +1,4 @@
-describe('CT11 - Envio de review de produto', () => {
+describe('CT21 - Envio de review de produto', () => {
   it('envia uma avaliação e exibe a confirmação de sucesso', () => {
     cy.visit('https://automationexercise.com/');
     cy.get('a[href="/products"]').first().click();
@@ -22,3 +22,4 @@ describe('CT11 - Envio de review de produto', () => {
     cy.contains('Thank you for your review.').should('be.visible');
   });
 });
+
