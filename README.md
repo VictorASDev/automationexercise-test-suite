@@ -91,8 +91,27 @@ Os comandos também podem ser executados diretamente com `npx cypress open` e `n
 | CT06 | Envio do formulário de contato | `cypress/e2e/08-contato.cy.js` |
 | CT10 | Assinatura na página inicial | `cypress/e2e/09-assinatura-home.cy.js` |
 | CT11 | Assinatura na página do carrinho | `cypress/e2e/10-assinatura-carrinho.cy.js` |
+| CT21 | Envio de review de produto (adicional) | `cypress/e2e/11-review-produto.cy.js` |
 
-Última execução registrada em 08/12/2026: **10 specs executados, 10 testes aprovados e 0 testes reprovados**.
+Execução da suíte-base registrada em 08/12/2026: **10 specs executados, 10 aprovados e 0 reprovados**. O CT21 de review foi executado em sessão separada e aprovado conforme as capturas Cypress. Os cinco casos manuais TM01–TM05 foram reportados como aprovados; as evidências estão em `evidencias/manual/`. A suíte tem 11 specs Cypress no total; não há registro de uma única execução conjunta dos 11.
+
+## Casos manuais executados
+
+| Caso | Funcionalidade | Evidência |
+| --- | --- | --- |
+| TM01 | Navegação via teclado | `evidencias/manual/TM01-navegacao-teclado.png` |
+| TM02 | Pesquisa sem produto correspondente | `evidencias/manual/TM02-busca-sem-resultado.png` |
+| TM03 | Validação de e-mail inválido | `evidencias/manual/TM03-email-invalido-1.png` |
+| TM04 | Validação de campo obrigatório | `evidencias/manual/TM04-campo-obrigatorio.png` |
+| TM05 | Quantidade do produto no carrinho | `evidencias/manual/TM05-quantidade-carrinho.png` |
+
+No TM02, nenhum produto indevido apareceu, mas a página não informou visualmente que a busca não encontrou resultados. Esse comportamento está registrado como observação de usabilidade no relatório técnico.
+
+## Relatórios e documentação
+
+- [Relatório técnico (PDF)](docs/Relatorio_Tecnico_Equipe_2.pdf)
+- [Relatório técnico editável (Markdown)](docs/Relatorio_Tecnico_Equipe_2.md)
+- [Fichas técnicas revisadas (PDF)](docs/Fichas_Tecnicas_Revisadas_Equipe_2.pdf)
 
 ## Organização sugerida
 
@@ -133,11 +152,12 @@ O relatório técnico deve incluir identificação da equipe e da aplicação, c
 ## Situação do trabalho
 
 - [x] Confirmar funcionalidades e fluxos disponíveis na aplicação.
-- [ ] Planejar e documentar pelo menos 15 casos positivos e negativos.
+- [x] Planejar e documentar pelo menos 15 casos positivos e negativos.
 - [x] Automatizar pelo menos 10 casos com Cypress e JavaScript.
-- [ ] Executar manualmente e documentar os casos não automatizados.
-- [ ] Registrar resultados, evidências e análise de falhas.
-- [ ] Concluir o relatório técnico e preparar a demonstração ao vivo.
+- [x] Executar manualmente e documentar cinco casos com evidências.
+- [x] Registrar resultados, evidências e análise da observação de busca sem resultados.
+- [x] Concluir o relatório técnico.
+- [ ] Realizar a apresentação em sala e a demonstração ao vivo na data definida pela professora.
 
 ## Referência da atividade
 
